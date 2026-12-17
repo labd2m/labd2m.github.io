@@ -144,6 +144,44 @@ async function loadResources() {
 
 
 
+            // Repositórios complementares (ex.: versão iOS, sistema web)
+
+            const extraRepos = [
+
+                ["github-ios", "GitHub (iOS)"],
+
+                ["github-web", "GitHub (Web)"]
+
+            ];
+
+
+
+            extraRepos.forEach(([key, label]) => {
+
+                if (resource.links[key]) {
+
+                    buttons += `
+
+                        <a
+
+                            href="${resource.links[key]}"
+
+                            target="_blank"
+
+                            class="resource-button">
+
+                            ${label}
+
+                        </a>
+
+                    `;
+
+                }
+
+            });
+
+
+
             if (resource.links.website) {
 
                 buttons += `
