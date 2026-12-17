@@ -162,6 +162,39 @@
 
         {
             "category": "applications",
+            "title": "BrainClear",
+            "shortName": "BrainClear",
+            "description": "Android application that helps users reduce excessive social media use by combining principles of Cognitive Behavioral Therapy (CBT) and gamification. It monitors usage passively, adds a reflective cognitive friction screen that asks users to name their emotion before unlocking an app, and rewards self-control with NeuroPoints, streaks, and progression ranks, keeping all data 100% offline on the device. Winner of first place at UFV's I Tech & Science.",
+            "image": "img/resources/brainclear.png",
+            "status": "Concluído",
+            "license": "",
+            "language": "Java",
+            "authors": [
+                "Igor Cristian Acácio Josafá",
+                "Lucas Vegi",
+                "Adriana Roque"
+            ],
+
+            "tags": [
+                "Android",
+                "Java",
+                "Bem-Estar Digital",
+                "Terapia Cognitivo-Comportamental",
+                "Gamificação",
+                "Tempo de Tela",
+                "Aplicativo Móvel"
+            ],
+
+            "links": {
+                "github": "",
+                "website": "",
+                "documentation": "",
+                "paper": ""
+            }
+        },
+
+        {
+            "category": "applications",
             "title": "Presente UFV",
             "shortName": "Presente UFV",
             "description": "Mobile application developed to support attendance tracking for academic activities at the Federal University of Viçosa (UFV) through geolocation, Bluetooth, QR codes, and other technologies, offering a practical digital alternative to traditional paper attendance sheets.",
