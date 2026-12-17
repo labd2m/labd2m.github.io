@@ -125,6 +125,43 @@
 
         {
             "category": "applications",
+            "title": "Animálium GO",
+            "shortName": "Animálium GO",
+            "description": "Location-based Android game for exploring and cataloging the fauna of the Zona da Mata region of Minas Gerais through geolocation and augmented reality. Players can also submit volunteered geographic information (VGI) reports of real sightings, which are validated by specialists in a web panel backed by a REST API. Developed in partnership with the Department of Animal Biology at UFV.",
+            "image": "img/resources/animalium-go.png",
+            "status": "Concluído",
+            "license": "MIT",
+            "language": "Java / TypeScript",
+            "authors": [
+                "Pedro Henrique Carvalho",
+                "Lucas Vegi",
+                "Sirlene Souza Rodrigues Sartori"
+            ],
+
+            "tags": [
+                "Android",
+                "Java",
+                "Node.js",
+                "TypeScript",
+                "Geolocalização",
+                "Realidade Aumentada",
+                "VGI",
+                "Biodiversidade",
+                "Jogos",
+                "Aplicativo Móvel"
+            ],
+
+            "links": {
+                "github": "https://github.com/labd2m/AnimaliumGo",
+                "github-web": "https://github.com/labd2m/AnimaliumGO-web",
+                "website": "https://animalium-go-web.vercel.app/",
+                "documentation": "",
+                "paper": ""
+            }
+        },
+
+        {
+            "category": "applications",
             "title": "Presente UFV",
             "shortName": "Presente UFV",
             "description": "Mobile application developed to support attendance tracking for academic activities at the Federal University of Viçosa (UFV) through geolocation, Bluetooth, QR codes, and other technologies, offering a practical digital alternative to traditional paper attendance sheets.",
